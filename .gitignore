@@ -1,0 +1,34 @@
+# Temporary backups, logs, and scratch artifacts
+*.log
+*.bak
+*.backup
+*.orig
+*.tmp
+*~
+backups/
+.backup/
+
+# Generated color outputs (to be wired with matugen in Phase 3)
+**/generated/
+**/*.generated.*
+**/colors-generated.*
+**/matugen-colors.*
+**/colors-matugen.*
+**/colors.lua
+**/colors.qml
+**/colors.json
+**/colors.css
+
+# OS cruft
+.DS_Store
+Thumbs.db
+Desktop.ini
+.directory
+.Trash-*
+
+# Editor / IDE cruft
+*.swp
+*.swo
+.*.sw?
+.vscode/
+.idea/

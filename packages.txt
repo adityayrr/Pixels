@@ -1,0 +1,20 @@
+# Official Arch Linux repositories ONLY (one package name per line).
+# Blank lines and '#' comments are ignored by install.fish.
+
+# Core tooling & deployment
+git
+stow
+
+# Wayland shell, wallpaper, theming, and media stack
+awww
+quickshell
+matugen
+ffmpeg
+jq
+mpv
+fzf
+curl-impersonate
+
+# Phase 2 notes:
+# - fuzzel, mako, and the chosen terminal package will be appended in Phase 2.
+# - ani-cli is tracked as an optional external tool (checked via `command -q ani-cli`, not installed by pacman).
