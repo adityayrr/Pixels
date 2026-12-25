@@ -12,9 +12,9 @@ backups/
 **/generated/
 **/*.generated.*
 **/colors-generated.*
+**/colors_generated.lua
 **/matugen-colors.*
 **/colors-matugen.*
-**/colors.lua
 **/colors.qml
 **/colors.json
 **/colors.css
